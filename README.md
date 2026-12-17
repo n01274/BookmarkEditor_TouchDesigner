@@ -20,8 +20,7 @@ TouchDesigner のエディタ上部にあるブックマークバーに、自分
 
 - TouchDesigner 2025~ 
   - 動作確認: Windows 2025.33070 / macOS 2025.33230
-- アイコン選択には、TouchDesignerのパレットにある `Tools/materialDesignIcons.tox` を使います
-
+  - 
 ## インストール
 
 1. `BookmarkEditor_ver1.2.tox` をプロジェクトの好きな場所にドラッグ&ドロップします
