@@ -93,6 +93,19 @@ toxには、使い方の参考として次の3つが最初から登録されて�
 - Render TOP の Camera / Geometry / Lights に、作ったカメラ・ライトと選択中のジオメトリを設定
 - ジオメトリ以外を選択しているときは何もしない
 
+## 自分で作ったUIを別の環境に持っていく
+
+Bookmark Editor で追加したボタンやスライダー、各 `Function` の中身は、すべて `Bookmark_Editor` COMP の中に保存されています。
+
+1. `Bookmark_Editor` COMP を右クリックして **Save Component .tox...** を選ぶ
+2. 好きな名前で tox として保存する
+3. 別のプロジェクトや別のPCで、その tox をネットワークにドラッグ&ドロップする
+
+置いた時点でブックマークバーに同じ並びで GUI が作り直され、`Function` の中身もそのまま戻ります。Windows と macOS の間でも持ち運べます。
+
+> **Note**
+> ブックマークバーの実体（`/ui/dialogs/bookmark_bar`）は TouchDesigner 本体側にあるので、バーの上の GUI だけでは持ち運べません。持っていくときは必ず `Bookmark_Editor` COMP ごと tox で保存してください。
+
 ## 仕組みと注意
 
 - ブックマークバーの本体は TouchDesigner上では隠されてるUI（`/ui/dialogs/bookmark_bar`）です。この tox はそこに GUI を追加します
