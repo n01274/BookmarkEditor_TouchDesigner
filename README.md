@@ -103,7 +103,7 @@ Bookmark Editor で追加したボタンやスライダー、各 `Function` の�
 
 置いた時点でブックマークバーに同じ並びで GUI が作り直され、`Function` の中身もそのまま戻ります。Windows と macOS の間でも持ち運べます。
 
-> **Note**
+> **Note：**
 > ブックマークバーの実体（`/ui/dialogs/bookmark_bar`）は TouchDesigner 本体側にあるので、バーの上の GUI だけでは持ち運べません。持っていくときは必ず `Bookmark_Editor` COMP ごと tox で保存してください。
 
 ## 仕組みと注意
